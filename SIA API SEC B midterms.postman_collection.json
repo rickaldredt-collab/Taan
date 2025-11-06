@@ -1,0 +1,204 @@
+{
+	"info": {
+		"_postman_id": "e71f6ae7-ab14-49ee-bf7b-c52c87b30257",
+		"name": "SIA API SEC B midterms",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48709383",
+		"_collection_link": "https://rickaldredt-7086294.postman.co/workspace/Taan%252C-Rick-Aldred's-Workspace~7b4bbcbe-968d-474c-840c-4bc45ce8d4e8/collection/48709383-e71f6ae7-ab14-49ee-bf7b-c52c87b30257?action=share&source=collection_link&creator=48709383"
+	},
+	"item": [
+		{
+			"name": "Display all",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/6",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						"6"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Search by Id",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Specific Search",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/search?name=a&minPrice=10",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						"search"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "a"
+						},
+						{
+							"key": "minPrice",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View Details",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/details",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						"details"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View Supplier",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/suppliers",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						"suppliers"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add product",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Rick Aldred E. Taan\",\r\n    \"email\": \"akositaan2@gmail.com\", \"phone\": \"69696969696\",\r\n    \"address\": \"Dumaguete\",\r\n    \"section\": \"B\"}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{Shortcut}}/users",
+					"host": [
+						"{{Shortcut}}"
+					],
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Product",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"product_name\": \"Laptop Asus\",\r\n  \"price\": 1300,\r\n  \"stock_quantity\": 8,\r\n  \"category_id\": 1,\r\n  \"supplier_id\": 1\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{Shortcut}}products/:id",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "101"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Product",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{Shortcut}}products/:id",
+					"host": [
+						"{{Shortcut}}products"
+					],
+					"path": [
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": "101"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
